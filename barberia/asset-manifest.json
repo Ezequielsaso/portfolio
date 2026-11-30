@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/portfolio/barberia/static/css/main.4da5bb8f.css",
+    "main.js": "/portfolio/barberia/static/js/main.8a8301c6.js",
+    "index.html": "/portfolio/barberia/index.html",
+    "main.4da5bb8f.css.map": "/portfolio/barberia/static/css/main.4da5bb8f.css.map",
+    "main.8a8301c6.js.map": "/portfolio/barberia/static/js/main.8a8301c6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4da5bb8f.css",
+    "static/js/main.8a8301c6.js"
+  ]
+}
