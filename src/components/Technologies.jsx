@@ -1,6 +1,5 @@
 
 import "../Technologies.css";
-import { useEffect, useRef, useState } from "react";
 
 import {
   FaJava,
@@ -81,143 +80,38 @@ const technologies = [
 ];
 
 export default function Technologies() {
-  const trackRef = useRef(null);
-  const positionRef = useRef(0);
-  const draggingRef = useRef(false);
-  const startXRef = useRef(0);
-  const startPositionRef = useRef(0);
-  const animationRef = useRef(null);
-  const lastTimeRef = useRef(0);
-  const [dragging, setDragging] = useState(false);
-
-
-  const items = [...technologies, ...technologies];
-
-  useEffect(() => {
-    let frame;
-
-    const animate = (time) => {
-      const track = trackRef.current;
-
-      if (track) {
-        if (lastTimeRef.current) {
-          const delta = Math.min(time - lastTimeRef.current, 32);
-
-          if (!draggingRef.current) {
-            positionRef.current += delta * 0.035;
-
-            const halfWidth = track.scrollWidth / 2;
-
-            if (halfWidth > 0 && positionRef.current >= halfWidth) {
-              positionRef.current %= halfWidth;
-            }
-
-            track.style.transform =
-              `translate3d(${-positionRef.current}px, 0, 0)`;
-          }
-        }
-
-        lastTimeRef.current = time;
-      }
-
-      frame = requestAnimationFrame(animate);
-      animationRef.current = frame;
-    };
-
-    frame = requestAnimationFrame(animate);
-
-    return () => {
-      cancelAnimationFrame(frame);
-      animationRef.current = null;
-      lastTimeRef.current = 0;
-    };
-  }, []);
-
-  const iniciarArrastre = (e) => {
-    if (e.button !== 0) return;
-
-    draggingRef.current = true;
-    setDragging(true);
-    startXRef.current = e.clientX;
-    startPositionRef.current = positionRef.current;
-
-    e.currentTarget.setPointerCapture(e.pointerId);
-  };
-
-  const mover = (e) => {
-    if (!draggingRef.current || !trackRef.current) return;
-
-    const halfWidth = trackRef.current.scrollWidth / 2;
-    if (!halfWidth) return;
-
-    positionRef.current =
-      ((startPositionRef.current - (e.clientX - startXRef.current)) %
-        halfWidth +
-        halfWidth) %
-      halfWidth;
-
-    trackRef.current.style.transform =
-      `translate3d(${-positionRef.current}px, 0, 0)`;
-  };
-
-  const terminarArrastre = () => {
-    draggingRef.current = false;
-    setDragging(false);
-  };
-
   return (
     <section id="technologies" className="technologies-section">
       <div className="technologies-container">
-        <p className="technologies-eyebrow">
-          TECNOLOGÍAS Y HERRAMIENTAS
-        </p>
+        <p className="technologies-eyebrow">02 / TECNOLOGÍAS</p>
 
         <h2 className="technologies-title">
-          Mi stack de <span>desarrollo</span>
+          Herramientas para construir <span>soluciones útiles.</span>
         </h2>
 
         <p className="technologies-description">
-          Herramientas y conceptos que utilizo en mis proyectos
-          personales de desarrollo.
+          Tecnologías y conceptos que aplico en mis proyectos personales de desarrollo.
         </p>
       </div>
 
-      <div
-        className={`technologies-marquee ${dragging ? "is-dragging" : ""}`}
-        onPointerDown={iniciarArrastre}
-        onPointerMove={mover}
-        onPointerUp={terminarArrastre}
-        onPointerCancel={terminarArrastre}
-        onLostPointerCapture={terminarArrastre}
-        aria-label="Tecnologías. Podés arrastrar para recorrerlas."
-      >
-        <div className="technologies-track" ref={trackRef}>
-          {items.map((technology, index) => {
-            const Icon = technology.icon;
+      <div className="technology-grid">
+        {technologies.map((technology) => {
+          const Icon = technology.icon;
 
-            return (
-              <article
-                className="technology-item"
-                key={`${technology.name}-${index}`}
-                aria-hidden={index >= technologies.length}
-              >
-                <div className="technology-icon">
-                  <Icon />
-                </div>
+          return (
+            <article className="technology-item" key={technology.name}>
+              <div className="technology-icon" aria-hidden="true">
+                <Icon />
+              </div>
 
-                <div className="technology-content">
-                  <h3>{technology.name}</h3>
-                  <p>{technology.description}</p>
-                </div>
-              </article>
-            );
-          })}
-        </div>
+              <div className="technology-content">
+                <h3>{technology.name}</h3>
+                <p>{technology.description}</p>
+              </div>
+            </article>
+          );
+        })}
       </div>
-
-      <p className="technologies-hint">
-        Arrastrá para explorar las tecnologías
-      </p>
     </section>
   );
 }

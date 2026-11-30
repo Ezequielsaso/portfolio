@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" fill="none">
+  <rect width="1200" height="680" rx="18" fill="#F5F2ED"/>
+  <path d="M18 0h1164a18 18 0 0 1 18 18v48H0V18A18 18 0 0 1 18 0Z" fill="#23231F"/>
+  <text x="34" y="42" fill="#F7F3ED" font-family="Arial,sans-serif" font-size="22" font-weight="700">✂ Barber</text>
+  <text x="1020" y="40" fill="#B6AFA4" font-family="Arial,sans-serif" font-size="13">Gestión de barbería</text>
+  <rect x="34" y="96" width="50" height="50" rx="15" fill="#23231F"/>
+  <text x="49" y="129" fill="#D7A16D" font-family="Georgia,serif" font-size="22" font-weight="700">B.</text>
+  <text x="103" y="106" fill="#AA774D" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">BARBERÍA · GESTIÓN</text>
+  <text x="103" y="140" fill="#25241F" font-family="Georgia,serif" font-size="30" font-weight="700">Tu agenda, bajo control.</text>
+  <rect x="808" y="99" width="292" height="44" rx="11" fill="#FFF" stroke="#E8E2D9"/>
+  <rect x="1008" y="104" width="84" height="34" rx="8" fill="#272722"/>
+  <text x="833" y="126" fill="#777168" font-family="Arial,sans-serif" font-size="13">Barberos</text>
+  <text x="923" y="126" fill="#777168" font-family="Arial,sans-serif" font-size="13">Clientes</text>
+  <text x="1030" y="126" fill="#FFF" font-family="Arial,sans-serif" font-size="13" font-weight="700">Turnos</text>
+  <g>
+    <rect x="34" y="177" width="355" height="91" rx="14" fill="#FFF" stroke="#EBE5DC"/>
+    <rect x="55" y="199" width="43" height="43" rx="12" fill="#F6EDE3"/>
+    <text x="113" y="211" fill="#888176" font-family="Arial,sans-serif" font-size="12">Turnos activos</text>
+    <text x="113" y="243" fill="#292823" font-family="Georgia,serif" font-size="28" font-weight="700">2</text>
+    <text x="332" y="242" fill="#AAA398" font-family="Arial,sans-serif" font-size="11">en agenda</text>
+  </g>
+  <g>
+    <rect x="422" y="177" width="355" height="91" rx="14" fill="#FFF" stroke="#EBE5DC"/>
+    <rect x="443" y="199" width="43" height="43" rx="12" fill="#F6EDE3"/>
+    <text x="501" y="211" fill="#888176" font-family="Arial,sans-serif" font-size="12">Para hoy</text>
+    <text x="501" y="243" fill="#292823" font-family="Georgia,serif" font-size="28" font-weight="700">2</text>
+    <text x="720" y="242" fill="#AAA398" font-family="Arial,sans-serif" font-size="11">reservas</text>
+  </g>
+  <g>
+    <rect x="810" y="177" width="356" height="91" rx="14" fill="#FFF" stroke="#EBE5DC"/>
+    <rect x="831" y="199" width="43" height="43" rx="12" fill="#F2EEEE"/>
+    <text x="889" y="211" fill="#888176" font-family="Arial,sans-serif" font-size="12">Cancelados</text>
+    <text x="889" y="243" fill="#292823" font-family="Georgia,serif" font-size="28" font-weight="700">1</text>
+  </g>
+  <rect x="34" y="292" width="366" height="350" rx="16" fill="#FFF" stroke="#E9E3DA"/>
+  <text x="58" y="326" fill="#AA774D" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.8">NUEVA RESERVA</text>
+  <text x="58" y="357" fill="#292823" font-family="Georgia,serif" font-size="23" font-weight="700">Agendar un turno</text>
+  <text x="58" y="382" fill="#8D877D" font-family="Arial,sans-serif" font-size="12">Sumá una visita a la agenda.</text>
+  <text x="58" y="419" fill="#555148" font-family="Arial,sans-serif" font-size="12" font-weight="700">Cliente</text>
+  <rect x="58" y="430" width="318" height="40" rx="8" fill="#FCFBF9" stroke="#E6E1D9"/>
+  <text x="72" y="455" fill="#8D877D" font-family="Arial,sans-serif" font-size="12">Seleccioná un cliente</text>
+  <text x="58" y="496" fill="#555148" font-family="Arial,sans-serif" font-size="12" font-weight="700">Barbero</text>
+  <rect x="58" y="507" width="318" height="40" rx="8" fill="#FCFBF9" stroke="#E6E1D9"/>
+  <text x="72" y="532" fill="#8D877D" font-family="Arial,sans-serif" font-size="12">¿Quién realiza el servicio?</text>
+  <text x="58" y="574" fill="#555148" font-family="Arial,sans-serif" font-size="12" font-weight="700">Fecha y horario</text>
+  <rect x="58" y="585" width="151" height="39" rx="8" fill="#FCFBF9" stroke="#E6E1D9"/>
+  <rect x="225" y="585" width="151" height="39" rx="8" fill="#FCFBF9" stroke="#E6E1D9"/>
+  <text x="72" y="609" fill="#8D877D" font-family="Arial,sans-serif" font-size="11">Elegir fecha</text>
+  <text x="239" y="609" fill="#8D877D" font-family="Arial,sans-serif" font-size="11">Elegir horario</text>
+  <rect x="422" y="292" width="744" height="350" rx="16" fill="#FFF" stroke="#E9E3DA"/>
+  <text x="448" y="326" fill="#AA774D" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.8">VISTA GENERAL</text>
+  <text x="448" y="357" fill="#292823" font-family="Georgia,serif" font-size="23" font-weight="700">Turnos agendados</text>
+  <rect x="448" y="375" width="692" height="38" rx="8" fill="#FCFBF9" stroke="#E8E3DB"/>
+  <text x="464" y="399" fill="#AAA398" font-family="Arial,sans-serif" font-size="12">⌕   Buscar cliente, barbero o teléfono...</text>
+  <g>
+    <rect x="448" y="428" width="692" height="91" rx="11" fill="#FFF" stroke="#EEE9E2"/>
+    <rect x="464" y="444" width="38" height="38" rx="12" fill="#F5ECE2"/>
+    <text x="478" y="469" fill="#A9754D" font-family="Georgia,serif" font-size="16" font-weight="700">M</text>
+    <text x="514" y="457" fill="#322F29" font-family="Arial,sans-serif" font-size="13" font-weight="700">Mateo Sosa</text>
+    <rect x="514" y="466" width="126" height="36" rx="9" fill="#292923"/>
+    <text x="526" y="480" fill="#B7AD9F" font-family="Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="1">BARBERO ASIGNADO</text>
+    <text x="526" y="494" fill="#FFF" font-family="Arial,sans-serif" font-size="10" font-weight="700">Bruno Vidal</text>
+    <rect x="1016" y="446" width="95" height="24" rx="12" fill="#EDF4ED"/>
+    <circle cx="1028" cy="458" r="3" fill="#6E9A72"/>
+    <text x="1037" y="462" fill="#59835D" font-family="Arial,sans-serif" font-size="9" font-weight="700">Agendado</text>
+    <text x="696" y="458" fill="#AAA398" font-family="Arial,sans-serif" font-size="8" font-weight="700">FECHA Y HORA</text>
+    <text x="696" y="476" fill="#555148" font-family="Arial,sans-serif" font-size="10">Mañana · 10:30</text>
+    <text x="851" y="458" fill="#AAA398" font-family="Arial,sans-serif" font-size="8" font-weight="700">DURACIÓN</text>
+    <text x="851" y="476" fill="#555148" font-family="Arial,sans-serif" font-size="10">45 min</text>
+  </g>
+  <g>
+    <rect x="448" y="533" width="692" height="91" rx="11" fill="#FFF" stroke="#EEE9E2"/>
+    <rect x="464" y="549" width="38" height="38" rx="12" fill="#F5ECE2"/>
+    <text x="478" y="574" fill="#A9754D" font-family="Georgia,serif" font-size="16" font-weight="700">C</text>
+    <text x="514" y="562" fill="#322F29" font-family="Arial,sans-serif" font-size="13" font-weight="700">Camila Ferreyra</text>
+    <rect x="514" y="571" width="126" height="36" rx="9" fill="#292923"/>
+    <text x="526" y="585" fill="#B7AD9F" font-family="Arial,sans-serif" font-size="7" font-weight="700" letter-spacing="1">BARBERO ASIGNADO</text>
+    <text x="526" y="599" fill="#FFF" font-family="Arial,sans-serif" font-size="10" font-weight="700">Luca Benítez</text>
+    <rect x="1016" y="551" width="95" height="24" rx="12" fill="#EDF4ED"/>
+    <circle cx="1028" cy="563" r="3" fill="#6E9A72"/>
+    <text x="1037" y="567" fill="#59835D" font-family="Arial,sans-serif" font-size="9" font-weight="700">Agendado</text>
+    <text x="696" y="563" fill="#AAA398" font-family="Arial,sans-serif" font-size="8" font-weight="700">FECHA Y HORA</text>
+    <text x="696" y="581" fill="#555148" font-family="Arial,sans-serif" font-size="10">Mañana · 12:00</text>
+    <text x="851" y="563" fill="#AAA398" font-family="Arial,sans-serif" font-size="8" font-weight="700">DURACIÓN</text>
+    <text x="851" y="581" fill="#555148" font-family="Arial,sans-serif" font-size="10">30 min</text>
+  </g>
+</svg>

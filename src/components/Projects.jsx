@@ -4,6 +4,16 @@ import { useEffect, useState } from "react";
 
 const projects = [
   {
+    title: "Barbería — Gestión de turnos",
+    description:
+      "Panel para administrar barberos, clientes y turnos, con una demo interactiva que no necesita backend.",
+    technologies: ["React", "Java", "Spring Boot", "CSS"],
+    github: null,
+    demo: `${import.meta.env.BASE_URL}barberia/index.html#/demo/barbers`,
+    images: ["/portfolio/barberia-preview.svg"],
+    status: "Completado",
+  },
+  {
     title: "API de Gestión de Usuarios",
     description:
       "API REST para administrar usuarios mediante operaciones CRUD, con validaciones y manejo de errores.",
@@ -83,11 +93,13 @@ export default function Projects() {
 
   return (
     <section id="projects" className="proyectos">
-      <h2 className="section-title">Proyectos</h2>
-
-      <p className="proyectos-descripcion">
-        Proyectos en los que aplico mis conocimientos de programación.
-      </p>
+      <div className="section-heading projects-heading">
+        <p className="section-eyebrow">03 / PROYECTOS</p>
+        <h2 className="section-title">Trabajo seleccionado</h2>
+        <p className="section-description">
+          Proyectos personales donde transformo ideas en soluciones funcionales.
+        </p>
+      </div>
 
       <div className="proyectos-grid">
         {projects.map((project) => {
@@ -96,7 +108,10 @@ export default function Projects() {
           const imagenActual = imagenes[indice];
 
           return (
-            <article className="card" key={project.title}>
+            <article
+              className={`card ${project.demo ? "card-featured" : ""}`}
+              key={project.title}
+            >
               {imagenActual && (
                 <div className="project-preview">
                   <div className="preview-bar">
@@ -109,17 +124,6 @@ export default function Projects() {
                     src={imagenActual}
                     alt={`Vista previa de ${project.title}`}
                     className="project-image"
-                    onMouseMove={(e) => {
-                      const rect = e.currentTarget.getBoundingClientRect();
-                      const x = (e.clientX - rect.left) / rect.width;
-                      const y = (e.clientY - rect.top) / rect.height;
-
-                      e.currentTarget.style.transform =
-                        `scale(1.25) translate(${(0.5 - x) * 20}px, ${(0.5 - y) * 20}px)`;
-                    }}
-                    onMouseLeave={(e) => {
-                      e.currentTarget.style.transform = "scale(1)";
-                    }}
                     onClick={() =>
                       setImagenAbierta({
                         titulo: project.title,
@@ -185,7 +189,7 @@ export default function Projects() {
               </div>
 
               <div className="proyecto-enlaces">
-                {project.github ? (
+                {project.github && (
                   <a
                     href={project.github}
                     target="_blank"
@@ -193,7 +197,13 @@ export default function Projects() {
                   >
                     Ver código en GitHub ↗
                   </a>
-                ) : (
+                )}
+                {project.demo && (
+                  <a className="proyecto-demo-enlace" href={project.demo}>
+                    Probar demo ↗
+                  </a>
+                )}
+                {!project.github && !project.demo && (
                   <span className="proyecto-sin-enlace">
                     Repositorio próximamente
                   </span>

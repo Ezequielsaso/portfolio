@@ -1,28 +1,16 @@
 
 import "../About.css";
-import {
-  FaLinkedin,
-  FaGithub,
-  FaJava,
-  FaLeaf,
-  FaDatabase,
-} from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 export default function About() {
   return (
     <section id="about" className="about-section">
       <div className="about-container">
         <div className="about-content">
-          <p className="about-eyebrow">
-            DESARROLLADOR BACKEND
-          </p>
-
           <h1>
             Cristian Ezequiel
             <span> Heredia</span>
           </h1>
-
-    
 
           <p className="about-description">
             Me estoy formando en desarrollo de software, con foco en
@@ -31,8 +19,6 @@ export default function About() {
             con JPA y arquitectura MVC, separando las responsabilidades
             entre Controller, Service y Repository.
           </p>
-
-         
 
           <div className="about-actions">
             <a href="#projects" className="about-btn about-btn-primary">
