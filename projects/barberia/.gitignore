@@ -1,0 +1,8 @@
+frontend/node_modules/
+frontend/build/
+frontend/coverage/
+backend/target/
+*.log
+.env
+.env.*
+!.env.example

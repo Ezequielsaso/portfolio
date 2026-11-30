@@ -1,7 +1,7 @@
 
 # Portfolio personal
 
-Sitio de portfolio creado con React y Vite. La sección **Proyectos** incluye una demo interactiva del sistema de gestión para barberías.
+Sitio de portfolio creado con React y Vite. La sección **Proyectos** incluye una demo interactiva del sistema de gestión para barberías y un enlace al código fuente.
 
 ## Desarrollo
 
@@ -12,9 +12,9 @@ npm run dev
 
 ## Demo de barbería
 
-El botón **Probar demo** abre una versión incluida dentro del sitio en `/portfolio/barberia/#/demo/barbers`. Permite recorrer barberos, clientes y turnos con datos ficticios; no requiere backend. Las modificaciones de prueba se guardan en la sesión actual del navegador.
+El botón **Probar demo** abre una versión incluida dentro del sitio en `/portfolio/barberia/index.html#/demo/barbers`. Permite recorrer barberos, clientes y turnos con datos ficticios; no requiere backend. Las modificaciones de prueba se guardan en la sesión actual del navegador.
 
-La demo se genera desde el frontend del proyecto de barbería y se copia a `public/barberia`. Los pasos para actualizar ese paquete están en el README del frontend.
+El código fuente del proyecto (frontend React y backend Spring Boot) está en [`projects/barberia`](./projects/barberia). La demo se genera desde su frontend y se copia como paquete estático a `public/barberia`; los pasos están en el README del frontend.
 
 ## Publicar en GitHub Pages
 

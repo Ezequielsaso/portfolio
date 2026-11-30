@@ -8,7 +8,7 @@ const projects = [
     description:
       "Panel para administrar barberos, clientes y turnos, con una demo interactiva que no necesita backend.",
     technologies: ["React", "Java", "Spring Boot", "CSS"],
-    github: null,
+    github: "https://github.com/Ezequielsaso/portfolio/tree/main/projects/barberia",
     demo: `${import.meta.env.BASE_URL}barberia/index.html#/demo/barbers`,
     images: ["/portfolio/barberia-preview.svg"],
     status: "Completado",
