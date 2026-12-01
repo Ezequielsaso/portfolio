@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+/secrets/
+*.p12
+*.jks
+*.keystore
+
+# Local database, uploads, and build output
+/backend/data/
+/backend/uploads/
+/backend/target/
+/frontend/node_modules/
+/frontend/dist/
+*.mv.db
+*.trace.db
+*.lock.db
+*.log

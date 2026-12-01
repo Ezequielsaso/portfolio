@@ -4,6 +4,27 @@ import { useEffect, useState } from "react";
 
 const projects = [
   {
+    title: "DataFlow — Plataforma de importación y validación de CSV",
+    description:
+      "Aplicación full stack para importar archivos CSV, validar registros con Spring Batch, guardar datos aceptados y consultar reportes de errores.",
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "Spring Batch",
+      "Spring Security",
+      "JWT",
+      "MySQL",
+      "React",
+      "Docker",
+    ],
+    github: "https://github.com/Ezequielsaso/portfolio/tree/main/projects/dataflow",
+    images: [
+      "/portfolio/dataflow-dashboard.png",
+      "/portfolio/dataflow-import-detail.png",
+    ],
+    status: "Completado",
+  },
+  {
     title: "Barbería — Gestión de turnos",
     description:
       "Panel para administrar barberos, clientes y turnos, con una demo interactiva que no necesita backend.",
