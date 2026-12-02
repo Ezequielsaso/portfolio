@@ -25,6 +25,15 @@ const projects = [
     status: "Completado",
   },
   {
+    title: "Watch Later — Extensión para guardar videos",
+    description:
+      "Extensión de Chrome para guardar videos y páginas para ver más tarde, organizarlos en una biblioteca personal y encontrarlos con una búsqueda rápida.",
+    technologies: ["JavaScript", "HTML", "CSS", "Chrome Extensions", "Manifest V3"],
+    github: "https://github.com/Ezequielsaso/watch-later",
+    images: ["/portfolio/watch-later-preview.png"],
+    status: "Completado",
+  },
+  {
     title: "Barbería — Gestión de turnos",
     description:
       "Panel para administrar barberos, clientes y turnos, con una demo interactiva que no necesita backend.",
